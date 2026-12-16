@@ -1,0 +1,50 @@
+{
+    "temperature": 0.995031084151397,
+    "tau_high": 0.43,
+    "tau_non_low": 0.35,
+    "target_val_high_recall": 0.98,
+    "uncertainty_entropy_cutoff": 0.55,
+    "uncertainty_margin_cutoff": 0.25,
+    "ood_bounds": {
+        "Age": {
+            "q_low": 15.0,
+            "q_high": 48.0,
+            "min": 15.0,
+            "max": 50.0
+        },
+        "SBP": {
+            "q_low": 85.0,
+            "q_high": 168.0,
+            "min": 70.0,
+            "max": 200.0
+        },
+        "DBP": {
+            "q_low": 60.0,
+            "q_high": 110.0,
+            "min": 45.0,
+            "max": 140.0
+        },
+        "Temp_F": {
+            "q_low": 95.1415,
+            "q_high": 103.8,
+            "min": 95.0,
+            "max": 104.0
+        },
+        "HR": {
+            "q_low": 46.0,
+            "q_high": 145.0,
+            "min": 45.0,
+            "max": 150.0
+        },
+        "BMI": {
+            "q_low": 16.4,
+            "q_high": 32.0,
+            "min": 14.9,
+            "max": 36.0
+        }
+    },
+    "sample_weights": {
+        "high_weight": 2.5,
+        "mid_weight": 1.25
+    }
+}

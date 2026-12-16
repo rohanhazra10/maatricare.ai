@@ -1,0 +1,101 @@
+{
+    "model": "MAATRICARE Safe-XGBoost (Clinical Features + Optuna + Calibrated + Red-Flag Guardrails)",
+    "dataset": "data/processed/master_maternal_risk_dataset_clean.csv",
+    "split_protocol": "70% Train / 10% Validation / 20% Test (StratifiedGroupKFold)",
+    "total_rows": 5846,
+    "training_rows": 4084,
+    "validation_rows": 586,
+    "testing_rows": 1176,
+    "best_cv_macro_f1": 0.9561763892873557,
+    "validation_metrics_ml_raw": {
+        "accuracy": 0.9761092150170648,
+        "macro_precision": 0.9763535430714084,
+        "macro_recall": 0.9721979184537085,
+        "macro_f1": 0.9741552754515718,
+        "weighted_f1": 0.9760457547971768,
+        "high_risk_recall": 0.9800995024875622,
+        "high_risk_precision": 0.9899497487437185,
+        "high_to_low_misses": 1,
+        "high_to_mid_misses": 3,
+        "mid_to_low_misses": 7
+    },
+    "validation_metrics": {
+        "accuracy": 0.9709897610921502,
+        "macro_precision": 0.9709926155820883,
+        "macro_recall": 0.9662113284153943,
+        "macro_f1": 0.9684301976932649,
+        "weighted_f1": 0.9708501492582823,
+        "high_risk_recall": 0.9800995024875622,
+        "high_risk_precision": 0.9704433497536946,
+        "high_to_low_misses": 1,
+        "high_to_mid_misses": 3,
+        "mid_to_low_misses": 6
+    },
+    "test_metrics_ml_raw": {
+        "accuracy": 0.967687074829932,
+        "macro_precision": 0.968268048931273,
+        "macro_recall": 0.9673167263202057,
+        "macro_f1": 0.967775056741345,
+        "weighted_f1": 0.9676754241564814,
+        "high_risk_recall": 0.9585365853658536,
+        "high_risk_precision": 0.9679802955665024,
+        "high_to_low_misses": 12,
+        "high_to_mid_misses": 5,
+        "mid_to_low_misses": 5
+    },
+    "accuracy": 0.9642857142857143,
+    "macro_precision": 0.9643247448873126,
+    "macro_recall": 0.963707627813231,
+    "macro_f1": 0.9640075818581698,
+    "weighted_f1": 0.9642971073182582,
+    "high_risk_recall": 0.9609756097560975,
+    "high_risk_precision": 0.9539951573849879,
+    "high_to_low_misses": 11,
+    "high_to_mid_misses": 5,
+    "mid_to_low_misses": 3,
+    "calibration_comparison": {
+        "temperature": 0.995031084151397,
+        "raw_nll": 0.1159080933550779,
+        "calibrated_nll": 0.11603355038951772,
+        "raw_brier": 0.017421017670115568,
+        "calibrated_brier": 0.017422598955365205,
+        "raw_ece": {
+            "top_label_ece": 0.009839293198520685,
+            "macro_class_ece": 0.010607326204211487,
+            "class_ece": {
+                "High": 0.01372802491391201,
+                "Low": 0.007918553348143776,
+                "Mid": 0.010175400350578668
+            }
+        },
+        "calibrated_ece": {
+            "top_label_ece": 0.009186466166771271,
+            "macro_class_ece": 0.010618529059585824,
+            "class_ece": {
+                "High": 0.013808846948600257,
+                "Low": 0.007922174427656813,
+                "Mid": 0.010124565802500403
+            }
+        }
+    },
+    "clinical_safety_summary": {
+        "tau_high": 0.43,
+        "tau_non_low": 0.35,
+        "test_red_flag_overrides": 3,
+        "test_ood_flagged": 51,
+        "test_clinician_review_flagged": 715
+    },
+    "best_parameters": {
+        "n_estimators": 750,
+        "max_depth": 7,
+        "learning_rate": 0.07865143092280762,
+        "subsample": 0.9145177807520161,
+        "colsample_bytree": 0.6798869162088549,
+        "min_child_weight": 3,
+        "gamma": 0.07630017194927292,
+        "reg_alpha": 0.22775453992723993,
+        "reg_lambda": 0.5827006726427936,
+        "high_weight": 2.5,
+        "mid_weight": 1.25
+    }
+}

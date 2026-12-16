@@ -1,0 +1,73 @@
+{
+    "model": "Optimized XGBoost",
+    "explained_records": 500,
+    "features": [
+        "Age",
+        "SBP",
+        "DBP",
+        "Temp_F",
+        "HR",
+        "BMI",
+        "MAP",
+        "Pulse_Pressure",
+        "Shock_Index",
+        "Rate_Pressure_Product",
+        "Temp_Deviation",
+        "BMI_Missing"
+    ],
+    "classes": [
+        "High",
+        "Low",
+        "Mid"
+    ],
+    "global_feature_importance": [
+        {
+            "Feature": "HR",
+            "Mean_Absolute_SHAP": 0.6118187308311462
+        },
+        {
+            "Feature": "BMI",
+            "Mean_Absolute_SHAP": 0.595510721206665
+        },
+        {
+            "Feature": "SBP",
+            "Mean_Absolute_SHAP": 0.5918236374855042
+        },
+        {
+            "Feature": "Age",
+            "Mean_Absolute_SHAP": 0.5379656553268433
+        },
+        {
+            "Feature": "Temp_Deviation",
+            "Mean_Absolute_SHAP": 0.4861883819103241
+        },
+        {
+            "Feature": "DBP",
+            "Mean_Absolute_SHAP": 0.43772217631340027
+        },
+        {
+            "Feature": "Pulse_Pressure",
+            "Mean_Absolute_SHAP": 0.3222521245479584
+        },
+        {
+            "Feature": "Shock_Index",
+            "Mean_Absolute_SHAP": 0.2726648449897766
+        },
+        {
+            "Feature": "Temp_F",
+            "Mean_Absolute_SHAP": 0.25963330268859863
+        },
+        {
+            "Feature": "Rate_Pressure_Product",
+            "Mean_Absolute_SHAP": 0.25195029377937317
+        },
+        {
+            "Feature": "MAP",
+            "Mean_Absolute_SHAP": 0.2434905469417572
+        },
+        {
+            "Feature": "BMI_Missing",
+            "Mean_Absolute_SHAP": 0.009281291626393795
+        }
+    ]
+}

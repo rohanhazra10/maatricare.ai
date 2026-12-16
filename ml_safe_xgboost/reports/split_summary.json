@@ -1,0 +1,32 @@
+{
+    "split_protocol": "70/10/20 Grouped Stratified",
+    "random_state": 42,
+    "total_rows": 5846,
+    "train": {
+        "rows": 4084,
+        "proportion": 0.6986,
+        "class_counts": {
+            "Low": 1606,
+            "High": 1431,
+            "Mid": 1047
+        }
+    },
+    "validation": {
+        "rows": 586,
+        "proportion": 0.1002,
+        "class_counts": {
+            "Low": 240,
+            "High": 201,
+            "Mid": 145
+        }
+    },
+    "test": {
+        "rows": 1176,
+        "proportion": 0.2012,
+        "class_counts": {
+            "Low": 482,
+            "High": 410,
+            "Mid": 284
+        }
+    }
+}

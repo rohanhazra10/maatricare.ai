@@ -1,0 +1,69 @@
+{
+    "bootstrap_resamples": 1000,
+    "baseline_6vitals_ci_95": {
+        "accuracy": {
+            "mean": 0.9634761904761905,
+            "ci_95_low": 0.951530612244898,
+            "ci_95_high": 0.9736394557823129
+        },
+        "macro_f1": {
+            "mean": 0.9630665010545244,
+            "ci_95_low": 0.9514240857185589,
+            "ci_95_high": 0.9733516156403804
+        },
+        "high_recall": {
+            "mean": 0.945844510167777,
+            "ci_95_low": 0.9219046153324824,
+            "ci_95_high": 0.9673486686305088
+        },
+        "high_roc_auc": {
+            "mean": 0.9875938186918573,
+            "ci_95_low": 0.9793568827129627,
+            "ci_95_high": 0.9945906745820363
+        },
+        "macro_brier": {
+            "mean": 0.02077879308246911,
+            "ci_95_low": 0.015792819595726152,
+            "ci_95_high": 0.026521120160292528
+        }
+    },
+    "maatricare_safe_xgboost_ci_95": {
+        "accuracy": {
+            "mean": 0.9644345238095239,
+            "ci_95_low": 0.9532312925170068,
+            "ci_95_high": 0.9744897959183674
+        },
+        "macro_f1": {
+            "mean": 0.9640878987307316,
+            "ci_95_low": 0.9527140441355727,
+            "ci_95_high": 0.9742832656176853
+        },
+        "high_recall": {
+            "mean": 0.9605273306012041,
+            "ci_95_low": 0.94170158096298,
+            "ci_95_high": 0.978774833518313
+        },
+        "high_roc_auc": {
+            "mean": 0.9902311694561192,
+            "ci_95_low": 0.982596381000471,
+            "ci_95_high": 0.996206947052395
+        },
+        "macro_brier": {
+            "mean": 0.017354300808446882,
+            "ci_95_low": 0.01253858963605273,
+            "ci_95_high": 0.022793356132606933
+        }
+    },
+    "mcnemar_overall_accuracy": {
+        "model_a_only_correct": 15,
+        "model_b_only_correct": 16,
+        "discordant_pairs": 31,
+        "p_value": 1.0
+    },
+    "mcnemar_high_risk_recall": {
+        "model_a_only_correct": 0,
+        "model_b_only_correct": 6,
+        "discordant_pairs": 6,
+        "p_value": 0.03125
+    }
+}
